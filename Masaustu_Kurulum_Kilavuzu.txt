@@ -1,0 +1,68 @@
+=============================================================================
+              REPERTUAR PRO - PENCERELER (WINDOWS) KURULUM REHBERİ
+=============================================================================
+Bu uygulama; Windows 7, Windows 8, Windows 10 ve Windows 11 işletim sistemlerinde 
+tamamen yerel (offline/çevrimdışı) ve yüksek performanslı olarak çalışabilir.
+
+Uygulamayı bilgisayarınızda çalıştırmak için aşağıdaki adımları takip etmeniz yeterlidir.
+
+-----------------------------------------------------------------------------
+GEREKSİNİM: Node.js Kurulumu
+-----------------------------------------------------------------------------
+Uygulamanın bilgisayarınızda çalışması için bilgisayarınızda "Node.js" programının 
+yüklü olması gerekmektedir. 
+
+1. Kullandığınız Windows sürümüne göre Node.js'i indirin:
+   - Windows 10 & Windows 11 için en güncel LTS sürümü:
+     https://nodejs.org/ (Önerilen sürüm: LTS)
+   
+   - Windows 7 & Windows 8 için Node.js v13.14.0 (Windows 7/8'i destekleyen son sürümdür):
+     https://nodejs.org/dist/latest-v13.x/ (Buradan .msi uzantılı yükleyiciyi indirin)
+
+2. İndirdiğiniz kurulum dosyasını çift tıklayarak açın ve "Next" (İleri) 
+   diyerek kurulumu tamamlayın. Kurulum sırasında özel bir ayar yapmanıza gerek yoktur.
+
+-----------------------------------------------------------------------------
+KOLAY ÇALIŞTIRMA (ÖNERİLEN YÖNTEM)
+-----------------------------------------------------------------------------
+Node.js kurulumunu tamamladıktan sonra:
+
+1. Bu klasör içerisindeki "baslat.bat" dosyasına çift tıklayın.
+2. Script, bilgisayarınızda ilk kez çalıştırılıyorsa gerekli bileşenleri otomatik 
+   olarak yükleyecek ve tarayıcınızda uygulamayı (http://localhost:3000 adresinde) açacaktır.
+3. Sonraki çalıştırmalarınızda sadece "baslat.bat" dosyasını açmanız yeterlidir; 
+   milisaniyeler içinde uygulamanız hazır hale gelir.
+
+-----------------------------------------------------------------------------
+ELLE (MANÜEL) ÇALIŞTIRMA ADIMLARI
+-----------------------------------------------------------------------------
+Eğer komut satırını kendiniz kullanmak isterseniz:
+
+1. Bu klasörün boş bir yerinde "Shift + Sağ Tık" yapıp "Komut satırını burada aç" 
+   veya "PowerShell penceresini burada açın" seçeneğini seçin.
+2. Sırasıyla şu komutları yazıp Enter tuşuna basın:
+
+   A) Bağımlılıkları Yüklemek İçin (Yalnızca İlk Seferde):
+      npm install
+
+   B) Uygulamayı Başlatmak İçin:
+      npm run dev
+
+3. Komut çalıştıktan sonra tarayıcınızı (Chrome, Edge vb.) açıp şu adrese gidin:
+   http://localhost:3000
+
+-----------------------------------------------------------------------------
+ÖNEMLİ İNCELİKLER & BİLGİLER
+-----------------------------------------------------------------------------
+* Veri Depolama: Eklediğiniz şarkılar, oluşturduğunuz kategoriler ve yaptığınız tüm 
+  özelleştirmeler tarayıcınızın "Yerel Depolama" (localStorage) alanına kaydedilir. 
+  Uygulamayı kapatıp açtığınızda veya bilgisayarınızı yeniden başlattığınızda verileriniz 
+  asla kaybolmaz.
+  
+* Yedekleme (Tavsiye): Verilerinizin güvence altında olması için sağ üst köşedeki 
+  "Bulut İndirme (Yedeği İndir)" butonunu kullanarak belirli aralıklarla repertuarınızı 
+  bilgisayarınıza yedek bir dosya (.json) olarak indirebilirsiniz. Windows'u sıfırlasanız 
+  bile bu yedeği uygulamaya sürükleyerek saniyeler içinde geri yükleyebilirsiniz.
+
+* İnternetsiz Kullanım: Bir kez her şey kurulup kurulduktan sonra, sahnede 
+  veya provada internetiniz olmasa bile bu uygulama bilgisayarınızda kusursuzca çalışır.

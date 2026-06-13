@@ -1,0 +1,6 @@
+{
+  "name": "Sanatçı Repertuar Yönetimi",
+  "description": "Sahne sanatçıları için hızlı, modern ve gelişmiş şarkı sözü ve repertuar yönetim programı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
